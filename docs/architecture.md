@@ -81,10 +81,6 @@ The registry discovers the manifest automatically. Keep IDs unique and match fil
 
 Store game state in the scene and initialize it in `create()`. Check a finished flag in input handlers and update logic. When the round ends, set the flag, stop movement or timers as needed, and call `this.finishRound('Player X wins!')` or another result string. Remove external event listeners when the scene shuts down.
 
-## Artwork
-
-PNG files can be replaced directly. The optional `tools/generate_art.py` script uses Pillow. Inspect the script before regenerating artwork you have customized.
-
 ## Multiplayer
 
 Online multiplayer is planned. The current engine launches local scenes and has no room service or network synchronization. Keeping game rules separate from drawing and input will make future multiplayer work easier.
