@@ -35,8 +35,8 @@ npm run preview
 
 I'd be really happy if you joined in! Whether you want to build a whole game, draw a tile, fix a tiny bug, or test a weird phone bug, there's room for you here.
 
-- Find ideas and report bugs in [Issues](../../issues).
-- Follow the work in [Projects](../../projects).
+- Browse and check off work in the [task list](TODO.md).
+- Report bugs or share ideas in [Issues](../../issues).
 - Read the [contributor guide](CONTRIBUTING.md) to get started.
 - Visit the [project guide](docs/architecture.md) to see how games work and add one of your own.
 

@@ -58,7 +58,7 @@ Set a scene's background with `this.cameras.main.setBackgroundColor('#ffa150')`.
 ## Add a game
 
 1. Create a folder such as `src/games/my-game/`.
-2. Add `scene.ts` with a class extending `ArcadeScene`. Use `create()` for setup and `update(time, delta)` for per-frame logic when needed.
+2. Copy `src/games/_template/scene.ts` into the folder and rename `TemplateScene`. Use `create()` for setup and `update(time, delta)` for per-frame logic when needed.
 3. Add a square PNG with the game title to `public/tiles/my-game.png`.
 4. Add `manifest.ts` with a default export.
 

@@ -4,7 +4,7 @@ Thanks for stopping by! I'd be happy to have you contribute, whether it's your f
 
 ## Find a task
 
-Browse [Issues](../../issues) for bugs and ideas or check [Projects](../../projects) for the current board. Open an issue if you'd like to suggest something new. For bigger changes, a quick discussion can help avoid duplicate work.
+Browse [TODO.md](TODO.md) for tasks or [Issues](../../issues) for bugs and ideas. Open an issue if you'd like to suggest something new. For bigger changes, a quick discussion can help avoid duplicate work.
 
 ## Work locally
 
@@ -16,7 +16,7 @@ Browse [Issues](../../issues) for bugs and ideas or check [Projects](../../proje
 
 ## Add a game
 
-Follow [the project guide](docs/architecture.md). Each game has its own folder, scene, manifest, and square PNG artwork. Keep code comments and user-facing text in English.
+Start with `src/games/_template/scene.ts` or follow [the project guide](docs/architecture.md). Each game has its own folder, scene, manifest, and square PNG artwork. Keep code comments and user-facing text in English.
 
 ## AI assistance
 
