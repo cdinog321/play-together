@@ -18,6 +18,7 @@
 - [ ] Plan multiplayer rooms, player identities, and turns.
 - [ ] Build the first online multiplayer prototype.
 - [ ] Test and refine multiplayer on phones and PCs.
+- [ ] Update and improve .md files.
 
 ## In progress
 
