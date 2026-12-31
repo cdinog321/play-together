@@ -4,7 +4,17 @@ import Phaser from 'phaser';
 import { ArcadeScene } from '../../core/scene';
 
 export class Gravity extends ArcadeScene {
+
+    private Speed = 350;
+    private gameOver = false;
+
+    private player!: Phaser.GameObjects.Rectangle;
+    private bottomGround!: Phaser.GameObjects.Rectangle;
+    private topGround!: Phaser.GameObjects.Rectangle;
+
+    private obstacles: Phaser.GameObjects.Rectangle[] = [];
   create() {
+    this.gameOver = false;
     this.fitCamera('left');
 
     this.Speed = 350;
@@ -16,7 +26,8 @@ export class Gravity extends ArcadeScene {
     this.physics.add.existing(this.bottomGround, true);
     this.physics.add.existing(this.topGround, true);
 
-    this.player.body.setGravityY(1200);
+    const playerBody = this.player.body as Phaser.Physics.Arcade.Body;
+    playerBody.setGravityY(1200);
     this.physics.add.collider(this.player, this.topGround);
     this.physics.add.collider(this.player, this.bottomGround);
 
@@ -51,6 +62,7 @@ export class Gravity extends ArcadeScene {
         body.setVelocityX(-this.Speed);
         this.obstacles.push(obstacle);
         this.physics.add.overlap(this.player, obstacle, () => {
+            this.gameOver = true;
             this.physics.pause();
             this.finishRound('This is the end');
 });
@@ -58,9 +70,10 @@ export class Gravity extends ArcadeScene {
 });
 
     const switchG = () => {
-      this.player.body.setGravityY(
-        this.player.body.gravity.y > 0 ? -1200 : 1200);
-    };
+        playerBody.setGravityY(
+        playerBody.gravity.y > 0 ? -1200 : 1200
+    );
+};
 
     this.input.keyboard?.on('keydown-SPACE', switchG);
     this.input.on('pointerdown', switchG);
